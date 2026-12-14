@@ -1,0 +1,370 @@
+{
+  "edition": "public_free",
+  "target_game_version": "1.0.2.1",
+  "target_runtime": "VODKA",
+  "archetypes": [
+    {
+      "id": "neon_bouncer",
+      "name_en": "Ocean Drive Bouncer",
+      "name_zh": "海洋大道夜店保安",
+      "description_en": "Night-shift velvet-rope enforcer on Ocean Drive. Starts with steady pocket cash, a beat-up sedan, and club contacts across Vice Beach.",
+      "description_zh": "常驻海洋大道霓虹夜店的晚班门卫。拥有稳定的起步现金、一辆二手代步轿车，以及罪恶海滩夜生活圈的人脉。",
+      "spawn_coords": [642.5, -1184.0, 14.2],
+      "starting_cash": 1850,
+      "starting_bank": 650,
+      "starter_vehicle_model": "premier_vice",
+      "starter_vehicle_name": "Declasse Premier Classic",
+      "starter_property_id": null,
+      "starter_garage_id": "garage_vice_alley_2",
+      "perks": ["melee_guard_stance", "nightclub_shift_bonus_10pct"]
+    },
+    {
+      "id": "gellhorn_mechanic",
+      "name_en": "Port Gellhorn Mechanic",
+      "name_zh": "盖尔霍恩港汽修技师",
+      "description_en": " Grease-stained wrench specialist from Port Gellhorn's dockside bays. Starts with a 2-car bay lockup, a utility pickup, and free roadside repairs.",
+      "description_zh": "出身盖尔霍恩港码头修车厂的资深技师。开局自带双车位小车库与工具皮卡，享受免费道路抢修与拖车加成。",
+      "spawn_coords": [-1248.0, -412.5, 9.8],
+      "starting_cash": 950,
+      "starting_bank": 1100,
+      "starter_vehicle_model": "bobcat_xl_port",
+      "starter_vehicle_name": "Vapid Bobcat XL Utility",
+      "starter_property_id": null,
+      "starter_garage_id": "garage_gellhorn_dock_2",
+      "perks": ["free_mechanic_delivery", "tow_shift_bonus_15pct"]
+    },
+    {
+      "id": "street_zero",
+      "name_en": "$35 Street Zero Hobo",
+      "name_zh": "$35 街头零起点流浪汉",
+      "description_en": "Woke up on a South Vice bus bench with $35 in crumpled bills, zero assets, and an empty stomach. True rags-to-Leonida survival challenge.",
+      "description_zh": "在南罪恶城公交长椅上醒来，口袋里只有皱巴巴的 35 美元、零资产与饥肠辘辘。真正的白手起家生存挑战。",
+      "spawn_coords": [118.4, -1622.0, 11.4],
+      "starting_cash": 35,
+      "starting_bank": 0,
+      "starter_vehicle_model": null,
+      "starter_vehicle_name": null,
+      "starter_property_id": null,
+      "starter_garage_id": null,
+      "perks": ["street_resilience_decay_minus_10pct"]
+    }
+  ],
+  "jobs": [
+    {
+      "id": "club_bouncer",
+      "name_en": "Ocean Drive Club Security Shift",
+      "name_zh": "海洋大道夜店门卫排班",
+      "legal": true,
+      "region": "Vice Beach",
+      "checkin_coords": [648.0, -1179.5, 14.2],
+      "shift_hours": 4.0,
+      "base_pay": 620,
+      "hunger_cost": 18.0,
+      "thirst_cost": 22.0,
+      "fatigue_cost": 24.0,
+      "reputation_gain": 8
+    },
+    {
+      "id": "port_logistics",
+      "name_en": "Port Gellhorn Container Logistics",
+      "name_zh": "盖尔霍恩港货运调度班次",
+      "legal": true,
+      "region": "Port Gellhorn",
+      "checkin_coords": [-1315.0, -468.0, 8.5],
+      "shift_hours": 5.0,
+      "base_pay": 780,
+      "hunger_cost": 24.0,
+      "thirst_cost": 28.0,
+      "fatigue_cost": 28.0,
+      "reputation_gain": 10
+    },
+    {
+      "id": "leonida_tow",
+      "name_en": "Leonida Roadside Tow & Impound",
+      "name_zh": "莱昂尼达道路清障拖车",
+      "legal": true,
+      "region": "Crosstown / Vice City",
+      "checkin_coords": [-320.5, -915.0, 13.0],
+      "shift_hours": 4.5,
+      "base_pay": 710,
+      "hunger_cost": 20.0,
+      "thirst_cost": 24.0,
+      "fatigue_cost": 25.0,
+      "reputation_gain": 9
+    }
+  ],
+  "properties": [
+    {
+      "id": "prop_south_vice_motel",
+      "name_en": "Flamingo Palms Efficiency Motel #14",
+      "name_zh": "火烈鸟棕榈汽车旅馆 14 号单间",
+      "region": "South Vice",
+      "tier": "starter",
+      "entrance_coords": [146.0, -1588.5, 11.6],
+      "bed_coords": [149.2, -1586.0, 11.6],
+      "purchase_price": 14500,
+      "weekly_rent_income": 650,
+      "included_parking_slots": 1
+    },
+    {
+      "id": "prop_gellhorn_port_studio",
+      "name_en": "Gellhorn Harborview Walk-Up Studio",
+      "name_zh": "盖尔霍恩港湾步梯单身公寓",
+      "region": "Port Gellhorn",
+      "tier": "starter",
+      "entrance_coords": [-1210.5, -388.0, 15.4],
+      "bed_coords": [-1207.0, -385.5, 15.4],
+      "purchase_price": 22000,
+      "weekly_rent_income": 980,
+      "included_parking_slots": 1
+    },
+    {
+      "id": "prop_ambrosia_bungalow",
+      "name_en": "Ambrosia Sugar-Mill Worker Bungalow",
+      "name_zh": "安布罗西亚糖厂街区平房",
+      "region": "Ambrosia",
+      "tier": "starter",
+      "entrance_coords": [-540.0, 615.0, 18.2],
+      "bed_coords": [-536.5, 618.0, 18.2],
+      "purchase_price": 28500,
+      "weekly_rent_income": 1250,
+      "included_parking_slots": 2
+    },
+    {
+      "id": "prop_little_cuba_duplex",
+      "name_en": "Calle Ocho Sunlit Duplex Unit B",
+      "name_zh": "小古巴第八街阳光复式 B 户",
+      "region": "Little Cuba",
+      "tier": "mid",
+      "entrance_coords": [295.0, -1120.0, 13.8],
+      "bed_coords": [298.4, -1116.8, 17.0],
+      "purchase_price": 46000,
+      "weekly_rent_income": 1950,
+      "included_parking_slots": 2
+    },
+    {
+      "id": "prop_vice_beach_artdeco_1br",
+      "name_en": "Collins Ave Art-Deco 1BR Flat",
+      "name_zh": "柯林斯大道装饰艺术一居室",
+      "region": "Vice Beach",
+      "tier": "mid",
+      "entrance_coords": [612.0, -1042.5, 19.5],
+      "bed_coords": [616.0, -1039.0, 19.5],
+      "purchase_price": 68000,
+      "weekly_rent_income": 2850,
+      "included_parking_slots": 2
+    },
+    {
+      "id": "prop_downtown_brickell_loft",
+      "name_en": "Downtown Metro Mid-Rise Loft",
+      "name_zh": "市中心轻轨中层工业风阁楼",
+      "region": "Downtown Vice",
+      "tier": "mid",
+      "entrance_coords": [84.5, -745.0, 32.0],
+      "bed_coords": [88.0, -741.2, 32.0],
+      "purchase_price": 85000,
+      "weekly_rent_income": 3500,
+      "included_parking_slots": 2
+    }
+  ],
+  "garages": [
+    {
+      "id": "garage_vice_alley_2",
+      "name_en": "Washington Ave Back-Alley Lockup (2-Car)",
+      "name_zh": "华盛顿大道后巷双车位车库",
+      "region": "Vice Beach",
+      "tier": "2-car",
+      "capacity": 2,
+      "coords": [588.0, -1198.0, 13.6],
+      "purchase_price": 9500,
+      "mechanic_delivery_supported": true
+    },
+    {
+      "id": "garage_gellhorn_dock_2",
+      "name_en": "Gellhorn Pier 4 Steel Bay (2-Car)",
+      "name_zh": "盖尔霍恩四号码头钢构双车库",
+      "region": "Port Gellhorn",
+      "tier": "2-car",
+      "capacity": 2,
+      "coords": [-1255.0, -420.0, 9.8],
+      "purchase_price": 8800,
+      "mechanic_delivery_supported": true
+    },
+    {
+      "id": "garage_little_cuba_6",
+      "name_en": "Little Cuba Roll-Up Motorcourt (6-Car)",
+      "name_zh": "小古巴卷帘门六车位中型车库",
+      "region": "Little Cuba",
+      "tier": "6-car",
+      "capacity": 6,
+      "coords": [264.0, -1148.5, 13.5],
+      "purchase_price": 29000,
+      "mechanic_delivery_supported": true
+    },
+    {
+      "id": "garage_downtown_parkade_6",
+      "name_en": "Downtown Transit Parkade Vault (6-Car)",
+      "name_zh": "市中心枢纽六车位地下车库",
+      "region": "Downtown Vice",
+      "tier": "6-car",
+      "capacity": 6,
+      "coords": [62.0, -782.0, 24.0],
+      "purchase_price": 34500,
+      "mechanic_delivery_supported": true
+    }
+  ],
+  "consumables": [
+    {
+      "id": "cuban_cafecito",
+      "name_en": "Ventanita Cuban Cafecito",
+      "name_zh": "街角古巴浓缩甜咖啡",
+      "price": 6,
+      "hunger_restore": 5.0,
+      "thirst_restore": 18.0,
+      "fatigue_relief": 14.0
+    },
+    {
+      "id": "chilled_coconut_water",
+      "name_en": "Ocean Drive Chilled Coconut Water",
+      "name_zh": "海洋大道冰镇鲜椰青",
+      "price": 9,
+      "hunger_restore": 4.0,
+      "thirst_restore": 42.0,
+      "fatigue_relief": 4.0
+    },
+    {
+      "id": "croqueta_medianoche_combo",
+      "name_en": "Medianoche Sandwich & Croquetas",
+      "name_zh": "午夜古巴三明治配炸肉丸套餐",
+      "price": 18,
+      "hunger_restore": 48.0,
+      "thirst_restore": 12.0,
+      "fatigue_relief": 0.0
+    },
+    {
+      "id": "calle_ocho_ropa_vieja",
+      "name_en": "Calle Ocho Ropa Vieja Platter",
+      "name_zh": "第八街慢炖手撕牛肉全餐",
+      "price": 32,
+      "hunger_restore": 78.0,
+      "thirst_restore": 25.0,
+      "fatigue_relief": 5.0
+    }
+  ],
+  "romance_partners": [
+    {
+      "id": "partner_valeria_dj",
+      "name_en": "Valeria Solis (Ocean Drive Lounge Resident DJ)",
+      "name_zh": "瓦莱丽娅·索利斯（海洋大道酒廊驻场 DJ）",
+      "meetup_coords": [651.0, -1165.0, 14.2],
+      "favorite_activity_en": "Late-night vinyl listening & boardwalk espresso",
+      "favorite_activity_zh": "深夜黑胶试听与海滨浓缩咖啡漫步"
+    },
+    {
+      "id": "partner_mateo_harbor",
+      "name_en": "Mateo Reyes (Biscayne Charter Skipper)",
+      "name_zh": "马特奥·雷耶斯（比斯坎湾游艇船长）",
+      "meetup_coords": [512.0, -1310.0, 6.5],
+      "favorite_activity_en": "Sunset causeway drive & dockside seafood",
+      "favorite_activity_zh": "跨海长堤日落兜风与码头海鲜晚餐"
+    }
+  ],
+  "neon_crown_act1_chapters": [
+    {
+      "chapter": 1,
+      "act": 1,
+      "id": "neon_crown_act1_ch1",
+      "title_en": "The Neon Crown — Act 1, Ch. 1: Velvet Rope & Broken Glass",
+      "title_zh": "霓虹王冠 · 第一幕第一章：天鹅绒围栏与碎玻璃",
+      "briefing_en": "Club Solaris manager Hector needs discreet off-books muscle after a rival promoter trashed his VIP terrace on Ocean Drive. Handle the fallout without drawing VCPD sirens.",
+      "briefing_zh": "海洋大道「日冕俱乐部」经理赫克托的露台包厢遭竞争对手恶意砸场。在不惊动罪恶城警局警笛的前提下摆平善后，赢下你在霓虹夜生活圈的第一块招牌。",
+      "start_coords": [646.0, -1180.0, 14.2],
+      "stages": [
+        {
+          "index": 0,
+          "objective_en": "Meet Hector behind Club Solaris on Ocean Drive and inspect the damaged VIP terrace.",
+          "objective_zh": "前往海洋大道日冕俱乐部后巷与赫克托碰头，勘查受损露台。",
+          "coords": [646.0, -1180.0, 14.2]
+        },
+        {
+          "index": 1,
+          "objective_en": "Track down the getaway driver's parked coupe behind the Washington Ave alley lockups.",
+          "objective_zh": "追踪闹事车手停在华盛顿大道后巷车库区的轿跑。",
+          "coords": [592.0, -1195.0, 13.6]
+        },
+        {
+          "index": 2,
+          "objective_en": "Confront promoter Rico's fixer and recover Club Solaris's stolen reservation ledger.",
+          "objective_zh": "与对手中间人当面对质，夺回日冕俱乐部被盗的贵宾账本。",
+          "coords": [545.0, -1240.0, 14.0]
+        }
+      ],
+      "choices": [
+        {
+          "id": "return_ledger_clean",
+          "label_en": "Return the intact ledger directly to Hector (+Reputation, steady cash)",
+          "label_zh": "将完好账本原封不动交还赫克托（高声望 + 稳健奖金）",
+          "cash_bonus": 1500,
+          "reputation_bonus": 20
+        },
+        {
+          "id": "negotiate_promoter_cut",
+          "label_en": "Extract a restitution fee from Rico's fixer before returning the ledger (+Extra Cash)",
+          "label_zh": "先向对手中间人索取双倍赔偿金再归还账本（更高现金回报）",
+          "cash_bonus": 2400,
+          "reputation_bonus": 10
+        }
+      ],
+      "base_cash_reward": 2000,
+      "base_reputation_reward": 15
+    },
+    {
+      "chapter": 2,
+      "act": 1,
+      "id": "neon_crown_act1_ch2",
+      "title_en": "The Neon Crown — Act 1, Ch. 2: Afterhours Soundcheck",
+      "title_zh": "霓虹王冠 · 第一幕第二章：凌晨试音间",
+      "briefing_en": "Rico's crew hijacked the custom sound-rig van hours before Solaris's Friday showcase. Intercept the van on the Venetian Causeway, deliver it intact, and claim your cut of the door.",
+      "briefing_zh": "周五重磅演出前夕，对手劫走了日冕俱乐部定制音响货车。在跨海长堤截获货车并完好送回现场，正式在海洋大道站稳脚跟。",
+      "start_coords": [648.5, -1177.0, 14.2],
+      "stages": [
+        {
+          "index": 0,
+          "objective_en": "Collect the GPS transponder signal from DJ Valeria at the Solaris loading dock.",
+          "objective_zh": "在俱乐部卸货区向驻场 DJ 瓦莱丽娅获取音响货车的定位信标。",
+          "coords": [652.0, -1168.0, 14.2]
+        },
+        {
+          "index": 1,
+          "objective_en": "Intercept the stolen sound-rig van near the Causeway toll plaza without wrecking the cargo.",
+          "objective_zh": "在跨海长堤收费广场附近截停被劫音响车，确保器材完好。",
+          "coords": [380.0, -960.0, 16.5]
+        },
+        {
+          "index": 2,
+          "objective_en": "Deliver the sound-rig van back to Club Solaris before doors open at midnight.",
+          "objective_zh": "在午夜开场前将音响货车安全驶回日冕俱乐部后门。",
+          "coords": [646.0, -1180.0, 14.2]
+        }
+      ],
+      "choices": [
+        {
+          "id": "partner_door_share",
+          "label_en": "Take Hector's VIP door-share bonus & permanent Solaris house discount",
+          "label_zh": "接受赫克托的门票分红与日冕俱乐部永久贵宾礼遇",
+          "cash_bonus": 2200,
+          "reputation_bonus": 25
+        },
+        {
+          "id": "upfront_hazard_payout",
+          "label_en": "Demand immediate hazard payout in crisp bills",
+          "label_zh": "要求当场结算全额高危行动现钞",
+          "cash_bonus": 3200,
+          "reputation_bonus": 12
+        }
+      ],
+      "base_cash_reward": 2800,
+      "base_reputation_reward": 20
+    }
+  ]
+}
