@@ -1,0 +1,11 @@
+[package]
+name = "al-core"
+description = "Pure-Rust gameplay engine, 3-need survival, dual-protagonist bootstrap, fade-to-black romance, gated free-tier economy & sidecar save system for Leonida: Another Life (Public Edition)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true

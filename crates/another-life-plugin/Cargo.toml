@@ -1,0 +1,17 @@
+[package]
+name = "another-life-plugin"
+description = "VODKA runtime bridge DLL (game_scarlett_master.exe v1.0.2.1) with prologue-verified hooks, bbc_mod_init C-ABI compatibility & live mods.ini hot-reload"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[lib]
+name = "another_life"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+al-core = { path = "../al-core" }
+serde.workspace = true
+serde_json.workspace = true
+windows-sys.workspace = true

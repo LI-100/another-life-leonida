@@ -1,0 +1,14 @@
+[package]
+name = "xinput-proxy"
+description = "Drop-in xinput1_4.dll dynamic forwarder for VODKA (game_scarlett_master.exe v1.0.2.1), chain-loading bbc_mods.dll and mods\\another_life.dll without touching vodka-launcher.exe"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[lib]
+name = "xinput1_4"
+crate-type = ["cdylib"]
+
+[dependencies]
+windows-sys.workspace = true

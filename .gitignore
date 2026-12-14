@@ -1,0 +1,21 @@
+# Rust / Cargo build outputs
+/target/
+**/*.rs.bk
+
+# Windows native linker artifacts
+*.pdb
+*.exp
+*.lib
+*.ilk
+*.dmp
+
+# Runtime sidecar saves and transient logs (keep static catalog tracked)
+data/another_life/*_save*.json
+data/another_life/*.tmp
+*.log
+
+# OS / Editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
