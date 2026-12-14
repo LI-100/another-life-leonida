@@ -1,7 +1,16 @@
-# Changelog — Leonida: Another Life (Free Public Edition)
+# Changelog — ANOTHER LIFE: LEONIDA (Free Public Edition)
 
-All notable changes to **Leonida: Another Life — Free Public Edition** (`another-life-public`) are documented in this file.
+All notable changes to **ANOTHER LIFE: LEONIDA — Free Public Edition** (`another-life-public`) are documented in this file.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+
+---
+
+## [0.1.1] — 2026-12-14
+
+### Added
+- **Official Branding & Logo Asset (`assets/logo.jpg`)**
+  - Integrated the official **ANOTHER LIFE: LEONIDA** Vice City sunset amber-magenta-purple gradient emblem on midnight dark background into `assets/logo.jpg`.
+  - Embedded centered logo banner at the top of `README.md` and aligned repository branding to **ANOTHER LIFE: LEONIDA — Free Public Edition** (`另一段人生：莱昂尼达 · 免费公开版`) across `README.md`, `PROGRESS.md`, and `CHANGELOG.md`.
 
 ---
 

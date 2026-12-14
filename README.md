@@ -1,4 +1,6 @@
-# Leonida: Another Life — Free Public Edition (莱昂尼达：另一段人生 · 免费公开版)
+<p align="center"><img src="assets/logo.jpg" alt="ANOTHER LIFE: LEONIDA" width="320" /></p>
+
+<h1 align="center">ANOTHER LIFE: LEONIDA — Free Public Edition<br/><sub>另一段人生：莱昂尼达 · 免费公开版</sub></h1>
 
 > **Target Game**: Grand Theft Auto VI (`game_scarlett_master.exe` `v1.0.2.1`)  
 > **Target Runtime**: **VODKA** (`ImageBase = 0x140000000`)  
@@ -9,11 +11,11 @@
 
 ## 1. Project Overview | 项目概述
 
-**Leonida: Another Life — Free Public Edition** is an open-source, plug-and-play life-simulation and world-enhancement expansion for **GTA VI (`v1.0.2.1`)** running on **VODKA**.
+**ANOTHER LIFE: LEONIDA — Free Public Edition** is an open-source, plug-and-play life-simulation and world-enhancement expansion for **GTA VI (`v1.0.2.1`)** running on **VODKA**.
 
-Unlike invasive script hooks or save-file patchers, **Another Life** deploys as a zero-modification drop-in package (`xinput1_4.dll` + `mods\another_life.dll`) modeled on the `fxceless/bbc-mods` plugin loader standard. It runs **continuously alongside Rockstar's main story** as an organic open-world enhancement—your meals, restful sleep buffs, owned safehouses, persistent garage cars, Mechanic roadside deliveries, and legal career earnings actively support your journey across Vice City and Leonida without ever mutating `vodka.exe` or vanilla GTA VI save binaries.
+Unlike invasive script hooks or save-file patchers, **ANOTHER LIFE: LEONIDA** deploys as a zero-modification drop-in package (`xinput1_4.dll` + `mods\another_life.dll`) modeled on the `fxceless/bbc-mods` plugin loader standard. It runs **continuously alongside Rockstar's main story** as an organic open-world enhancement—your meals, restful sleep buffs, owned safehouses, persistent garage cars, Mechanic roadside deliveries, and legal career earnings actively support your journey across Vice City and Leonida without ever mutating `vodka.exe` or vanilla GTA VI save binaries.
 
-**《莱昂尼达：另一段人生 · 免费公开版》** 是专为 **VODKA** 运行时下的 **GTA VI (`v1.0.2.1`)** 打造的即插即用生活模拟与开放世界增强模组。模组采用零侵入式 `xinput1_4.dll` 动态代理与 `mods\another_life.dll` 插件总线架构（完全兼容 `bbc-mods` 生态），**零修改游戏本体与 `vodka.exe`**，并以独立 JSON 旁路存档（Sidecar Save）持久化全部人生进度。
+**《另一段人生：莱昂尼达 · 免费公开版》（ANOTHER LIFE: LEONIDA）** 是专为 **VODKA** 运行时下的 **GTA VI (`v1.0.2.1`)** 打造的即插即用生活模拟与开放世界增强模组。模组采用零侵入式 `xinput1_4.dll` 动态代理与 `mods\another_life.dll` 插件总线架构（完全兼容 `bbc-mods` 生态），**零修改游戏本体与 `vodka.exe`**，并以独立 JSON 旁路存档（Sidecar Save）持久化全部人生进度。
 
 ---
 
@@ -145,7 +147,7 @@ All pointers are bound relative to `IMAGE_BASE = 0x140000000` **only after** `Vi
 
 ## 7. Open-Source Projects & Credits | 开源项目致谢与引用声明
 
-**Leonida: Another Life — Free Public Edition** stands on the shoulders of pioneering open-source work across the GTA VI / RAGE9 runtime and Rust systems communities. We gratefully acknowledge every project referenced or used:
+**ANOTHER LIFE: LEONIDA — Free Public Edition** stands on the shoulders of pioneering open-source work across the GTA VI / RAGE9 runtime and Rust systems communities. We gratefully acknowledge every project referenced or used:
 
 | Project / Crate | Author / Maintainer | Link | License | Technical Role in This Repository |
 | :--- | :--- | :--- | :--- | :--- |
@@ -156,4 +158,4 @@ All pointers are bound relative to `IMAGE_BASE = 0x140000000` **only after** `Vi
 | **`serde_json`** | **Erick Tryzelaar, David Tolnay** | `https://github.com/serde-rs/json` | **MIT OR Apache-2.0** | RFC 8259 UTF-8 parsing of `data/catalog_public.json` and atomic `.tmp`-swap persistence for `another_life_public_save.json`. |
 | **`windows-sys`** | **Microsoft (`windows-rs`)** | `https://github.com/microsoft/windows-rs` | **MIT OR Apache-2.0** | Zero-overhead Win32 FFI bindings (`GetSystemDirectoryW`, `LoadLibraryW`, `GetProcAddress`, `VirtualQuery`, `GetModuleFileNameW`, `GetAsyncKeyState`) powering `xinput-proxy` and `another-life-plugin`. |
 
-> **License Compliance Notice**: In accordance with the **GNU General Public License v3.0 (GPL-3.0)** terms of **fxceless/bbc-mods** and **LarpCity / Darner**, this repository (**Leonida: Another Life — Free Public Edition**) is distributed as free and open-source software under `GPL-3.0-or-later`.
+> **License Compliance Notice**: In accordance with the **GNU General Public License v3.0 (GPL-3.0)** terms of **fxceless/bbc-mods** and **LarpCity / Darner**, this repository (**ANOTHER LIFE: LEONIDA — Free Public Edition**) is distributed as free and open-source software under `GPL-3.0-or-later`.

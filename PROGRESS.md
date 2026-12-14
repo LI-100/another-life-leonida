@@ -1,8 +1,9 @@
-# Development Progress — Leonida: Another Life (Free Public Edition)
+# Development Progress — ANOTHER LIFE: LEONIDA (Free Public Edition)
 
 **Repository**: `another-life-public`  
+**Brand Identity**: **ANOTHER LIFE: LEONIDA** (`assets/logo.jpg`)  
 **Target Binary**: `game_scarlett_master.exe` `v1.0.2.1` on **VODKA** (`ImageBase = 0x140000000`)  
-**Current Release**: `v0.1.0`  
+**Current Release**: `v0.1.1`  
 **Build & Test Status**: 100% Passing (`cargo test` & `cargo build --release`)
 
 ---
@@ -34,6 +35,9 @@
 - [x] **M4 — Bilingual Documentation, Open-Source Credits & Release Verification**
   - [x] Bilingual CN/EN `README.md` with full Open-Source Projects & Credits (`VODKA`, `LarpCity/Darner`, `fxceless/bbc-mods`, `serde`, `serde_json`, `windows-sys`)
   - [x] `PROGRESS.md` & `CHANGELOG.md`
+- [x] **M5 — Official Branding & Visual Identity (`ANOTHER LIFE: LEONIDA`)**
+  - [x] Integrated official Vice City sunset gradient emblem at `assets/logo.jpg`
+  - [x] Centered logo banner and unified **ANOTHER LIFE: LEONIDA** branding across `README.md`, `PROGRESS.md`, and `CHANGELOG.md`
 
 ---
 
